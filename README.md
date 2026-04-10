@@ -2,6 +2,8 @@
 
 Reinforcement learning for quadcopter control using [gym-pybullet-drones](https://utiasdsl.github.io/gym-pybullet-drones/) and Stable-Baselines3. Works on **macOS** (Apple Silicon and Intel).
 
+![Simulation UI](assets/sim-ui.png)
+
 ## Setup
 
 ```bash
